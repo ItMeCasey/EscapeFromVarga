@@ -1,0 +1,29 @@
+name: Compatibility / Performance
+description: Report a mod conflict, rendering issue, or FPS / TPS lag spike
+labels: [compatibility]
+body:
+  - type: input
+    id: pack_version
+    attributes:
+      label: Pack version
+      placeholder: e.g. 2026.12.1
+    validations:
+      required: true
+  - type: textarea
+    id: extra_mods
+    attributes:
+      label: Extra mods, shaders, or resource packs
+      description: List anything added or changed from the default Escape from Varga mod list (including shader packs).
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware / Memory (for performance issues)
+      placeholder: e.g. CPU, GPU, allocated RAM, render distance
+  - type: textarea
+    id: details
+    attributes:
+      label: Details & logs
+      description: Describe the conflict or lag spike and attach screenshots or `logs/latest.log`.
+      render: text
+    validations:
+      required: true

@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a new feature, UI improvement, or quality-of-life change for the modpack
+labels: [enhancement]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature idea
+      description: Describe what you'd like to see added or changed in Escape from Varga.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: Explain how it improves the Raid or Survival experience.
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Applies to
+      options:
+        - Raid mode
+        - Survival mode
+        - Both

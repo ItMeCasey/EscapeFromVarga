@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Operator's Armory (Guns & Gear)
+    url: https://github.com/ItMeCasey/OperatorsArmory/issues
+    about: Issues specific to Operator's Armory standalone
+  - name: Operator's Exchange (Traders & Economy)
+    url: https://github.com/ItMeCasey/OperatorsExchange/issues
+    about: Issues specific to Operator's Exchange standalone
+  - name: Operator's Theater (Raids, Maps & Safehouse)
+    url: https://github.com/ItMeCasey/OperatorsTheater/issues
+    about: Issues specific to Operator's Theater standalone
+  - name: Operator's Infirmary (Health & Medicine)
+    url: https://github.com/ItMeCasey/OperatorsInfirmary/issues
+    about: Issues specific to Operator's Infirmary standalone

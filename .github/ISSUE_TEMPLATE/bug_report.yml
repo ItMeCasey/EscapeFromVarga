@@ -1,0 +1,71 @@
+name: Bug Report
+description: Report a crash, bug, broken UI, audio issue, or unexpected behavior in Escape from Varga
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting a bug in **Escape from Varga**! Please fill in as much detail as you can.
+  - type: input
+    id: pack_version
+    attributes:
+      label: Pack version
+      placeholder: e.g. 2026.12.1
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: World mode
+      options:
+        - Raid (Safehouse / Extraction)
+        - Survival (Vanilla)
+        - Main Menu / Loading Screen
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Singleplayer
+        - Multiplayer (Client)
+        - Dedicated Server
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Area
+      options:
+        - Crash / Startup
+        - Combat / Guns / Gear
+        - Raids / Maps / Extracts
+        - Safehouse
+        - Traders / Tasks / Insurance
+        - Health / Medicine / Injuries
+        - UI / HUD / Menus / Keybinds
+        - Audio / Ambience / Music
+        - Other
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Launch Escape from Varga
+        2. Click Raid
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Crash report / Screenshots
+      description: Paste relevant lines from `logs/latest.log` or drag-and-drop screenshots or a crash report.
+      render: text
