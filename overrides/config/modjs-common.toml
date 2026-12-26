@@ -1,0 +1,43 @@
+[unify]
+	#Add ModJS items for the materials listed in 'materials' (see the Unify wiki page).
+	registerMaterials = false
+	#Materials to add items for when registerMaterials is on, for example ["copper", "tin"].
+	materials = []
+	#Kinds of items to add for each material, for example ["ingot", "dust", "plate"].
+	kinds = []
+	#Also add items for the vanilla materials.
+	includeVanilla = false
+	#Colors of materials as "name=#rrggbb" (also 0xrrggbb or a decimal number) for the generated item textures.
+	colors = []
+	#Mod ids in order of preference: the item of the first mod that has one becomes the canonical item of a group.
+	prefer = ["modjs"]
+	#Categories to unify automatically, for example ["ingots", "ores"].
+	auto = []
+	#Unify fluids too.
+	autoFluids = false
+	#Swap the ore features in biomes for the canonical ores.
+	oreWorldgen = false
+	#Convert ore blocks in chunks that are already generated.
+	oreChunks = false
+	#How recipe inputs are rewritten: canonical replaces an input with the canonical item, tag replaces it with the group tag.
+	inputs = "canonical"
+	#Mod ids whose items are never unified.
+	skipMods = []
+	#Item ids and tags that are never unified.
+	skipItems = []
+	#Recipe ids and filters that are never rewritten.
+	skipRecipes = []
+	#Swap non-canonical items in inventories for the canonical item.
+	swapInventories = true
+	#Rewrite the outputs and inputs of recipes.
+	convertRecipes = true
+
+[client]
+	#Automatically proceed past Minecraft's experimental world settings warning screen.
+	skipExperimentalWarning = true
+	#Automatically skip Minecraft's bypassable backup/deprecation confirmation screens when loading a world.
+	skipBypassableWarnings = true
+
+[script]
+	#Seconds a single script call (an event handler, a scheduled task, a loading script) may run before ModJS aborts it as a safe script error. Stops a buggy script from freezing the server. 0 or less turns the guard off.
+	timeoutSeconds = 5
