@@ -1,3 +1,4 @@
+// Copyright (c) 2026 ItMeCasey Studios. All rights reserved.
 // Escape from Varga: SMWTI is off in a Raid world, so it cannot point out hidden enemies, and on in other worlds.
 (() => {
   const RaidWorld = Java.loadClass('com.itmecasey.ot.RaidWorld');

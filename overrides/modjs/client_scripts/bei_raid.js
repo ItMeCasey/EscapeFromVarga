@@ -1,3 +1,4 @@
+// Copyright (c) 2026 ItMeCasey Studios. All rights reserved.
 // Escape from Varga: BEI's item browser and project HUD are off in a Raid world, and back on in other worlds.
 (() => {
   const RaidWorld = Java.loadClass('com.itmecasey.ot.RaidWorld');

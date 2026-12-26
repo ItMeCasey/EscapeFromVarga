@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 ItMeCasey Studios. All rights reserved.
 """Puts a test instance together from jars on this PC.
 
   python scripts/build_instance.py            client instance in build/client

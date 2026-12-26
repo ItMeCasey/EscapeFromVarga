@@ -1,3 +1,4 @@
+# Copyright (c) 2026 ItMeCasey Studios. All rights reserved.
 """Stylized icon options on a 64 x 64 pixel grid: A emblem, B poster, C badge. Reads make_icons.py for the mods' art."""
 import math
 from pathlib import Path

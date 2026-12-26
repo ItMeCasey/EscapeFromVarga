@@ -1,3 +1,4 @@
+# Copyright (c) 2026 ItMeCasey Studios. All rights reserved.
 """Three icon options per mod, composed from the mods' own art. Run from anywhere; reads the repos, writes only here."""
 import sys
 from pathlib import Path
