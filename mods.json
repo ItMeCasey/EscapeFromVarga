@@ -13,7 +13,7 @@
     {"name": "Arc Effects", "file": "arceffects-neoforge-mc26.3-2026.12.6.jar", "project": 1878615, "slug": "arc-effects", "fileId": 10598486, "side": "both"},
     {"name": "BEI", "file": "bei-neoforge-mc26.3-2026.12.9.jar", "project": 1783910, "slug": "bei", "fileId": 10530478, "cache": "bei-26.3-neoforge-2026.12.9.jar", "side": "both"},
     {"name": "SMWTI", "file": "smwti-neoforge-26.3-2026.11.7.jar", "project": 1781438, "slug": "smwti", "fileId": 9615905, "local": "SMWTI/versions/mc26.3/neoforge/build/libs", "side": "both"},
-    {"name": "ModJS", "file": "modjs-neoforge-mc26.3-2026.12.19.jar", "project": 1783874, "slug": "modjs", "fileId": 10597118, "side": "both"},
+    {"name": "ModJS", "file": "modjs-neoforge-mc26.3-2026.12.20.jar", "project": 1783874, "slug": "modjs", "fileId": 10610298, "side": "both"},
     {"name": "Smoother Font", "file": "smootherfont-neoforge-mc26.3-2026.12.3.jar", "project": 1866831, "slug": "smoother-font", "fileId": 10438221, "cache": "smootherfont-neoforge-mc26.3-2026.12.3.jar", "side": "client"},
     {"name": "Barely Heard", "file": "barelyheard-neoforge-mc26.3-2026.12.3.jar", "project": 1871076, "slug": "barely-heard", "fileId": 10598247, "side": "both"},
     {"name": "Sodium", "file": "sodium-neoforge-0.9.4-mc26.3.jar", "project": 394468, "slug": "sodium", "fileId": 10105304, "side": "client"},
