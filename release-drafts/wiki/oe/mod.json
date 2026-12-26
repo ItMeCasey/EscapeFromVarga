@@ -1,0 +1,60 @@
+{
+  "name": "Operator's Exchange",
+  "tagline": "Loot to find, money to carry, and traders to sell to, swap with and buy gear from.",
+  "icon": "images/icon.png",
+  "home": "home",
+  "minecraft": "26.3",
+  "loaders": "NeoForge",
+  "license": "Operator's Exchange is released under the MIT License.",
+  "links": [
+    {
+      "label": "Source",
+      "url": "https://github.com/ItMeCasey/OperatorsExchange"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/ItMeCasey/OperatorsExchange/issues"
+    }
+  ],
+  "nav": [
+    {
+      "title": "Getting started",
+      "pages": [
+        {
+          "slug": "home",
+          "title": "Operator's Exchange"
+        },
+        {
+          "slug": "getting-started",
+          "title": "Getting started"
+        }
+      ]
+    },
+    {
+      "title": "Features",
+      "pages": [
+        {
+          "slug": "loot",
+          "title": "Loot"
+        },
+        {
+          "slug": "traders",
+          "title": "Traders"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "pages": [
+        {
+          "slug": "compatibility",
+          "title": "Compatibility"
+        },
+        {
+          "slug": "scripting",
+          "title": "Scripting"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Binaries & downloaded mod jars (use mods.json + scripts/build_instance.py)
+*.jar
+jars/
+mods/
+
+# Build & runtime outputs
+build/
+run/
+logs/
+crash-reports/
+saves/
+backups/
+screenshots/
+*.log
+*.bak
+*.tmp
+*.part
+
+# Python / OS / IDE noise
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Secrets & local env
+.env
+.env.*
+*.env
+*secret*
+*token*

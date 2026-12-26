@@ -1,0 +1,3 @@
+# Escape from Varga: reverb and muffling on. Ambient sounds stay off.
+[effects]
+	enabled = true

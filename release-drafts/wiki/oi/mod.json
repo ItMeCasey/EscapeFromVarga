@@ -1,0 +1,60 @@
+{
+  "name": "Operator's Infirmary",
+  "tagline": "Injuries, limb health, medicine, food and drink for survival.",
+  "icon": "images/icon.png",
+  "home": "home",
+  "minecraft": "26.3",
+  "loaders": "NeoForge",
+  "license": "Operator's Infirmary is released under the MIT License.",
+  "links": [
+    {
+      "label": "Source",
+      "url": "https://github.com/ItMeCasey/OperatorsInfirmary"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/ItMeCasey/OperatorsInfirmary/issues"
+    }
+  ],
+  "nav": [
+    {
+      "title": "Getting started",
+      "pages": [
+        {
+          "slug": "home",
+          "title": "Operator's Infirmary"
+        },
+        {
+          "slug": "getting-started",
+          "title": "Getting started"
+        }
+      ]
+    },
+    {
+      "title": "Features",
+      "pages": [
+        {
+          "slug": "injuries",
+          "title": "Limbs and injuries"
+        },
+        {
+          "slug": "medicine-and-needs",
+          "title": "Medicine, food and drink"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "pages": [
+        {
+          "slug": "compatibility",
+          "title": "Compatibility"
+        },
+        {
+          "slug": "scripting",
+          "title": "Scripting"
+        }
+      ]
+    }
+  ]
+}

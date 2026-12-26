@@ -1,0 +1,60 @@
+{
+  "name": "Operator's Theater",
+  "tagline": "Raid maps with loot, enemies, bosses and extracts, played against the clock.",
+  "icon": "images/icon.png",
+  "home": "home",
+  "minecraft": "26.3",
+  "loaders": "NeoForge",
+  "license": "Operator's Theater is released under the MIT License.",
+  "links": [
+    {
+      "label": "Source",
+      "url": "https://github.com/ItMeCasey/OperatorsTheater"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/ItMeCasey/OperatorsTheater/issues"
+    }
+  ],
+  "nav": [
+    {
+      "title": "Getting started",
+      "pages": [
+        {
+          "slug": "home",
+          "title": "Operator's Theater"
+        },
+        {
+          "slug": "getting-started",
+          "title": "Getting started"
+        }
+      ]
+    },
+    {
+      "title": "Features",
+      "pages": [
+        {
+          "slug": "enemies",
+          "title": "Enemies and factions"
+        },
+        {
+          "slug": "maps",
+          "title": "Maps and extracts"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "pages": [
+        {
+          "slug": "compatibility",
+          "title": "Compatibility"
+        },
+        {
+          "slug": "scripting",
+          "title": "Scripting"
+        }
+      ]
+    }
+  ]
+}

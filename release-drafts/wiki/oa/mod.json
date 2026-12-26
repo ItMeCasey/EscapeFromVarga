@@ -1,0 +1,68 @@
+{
+  "name": "Operator's Armory",
+  "tagline": "Build modular firearms part by part, with real ballistics, magazines and handling.",
+  "icon": "images/icon.png",
+  "home": "home",
+  "minecraft": "26.3",
+  "loaders": "NeoForge",
+  "license": "Operator's Armory is released under the MIT License.",
+  "links": [
+    {
+      "label": "Source",
+      "url": "https://github.com/ItMeCasey/OperatorsArmory"
+    },
+    {
+      "label": "Issues",
+      "url": "https://github.com/ItMeCasey/OperatorsArmory/issues"
+    }
+  ],
+  "nav": [
+    {
+      "title": "Getting started",
+      "pages": [
+        {
+          "slug": "home",
+          "title": "Operator's Armory"
+        },
+        {
+          "slug": "getting-started",
+          "title": "Getting started"
+        }
+      ]
+    },
+    {
+      "title": "Features",
+      "pages": [
+        {
+          "slug": "armor-and-gear",
+          "title": "Armor and gear"
+        },
+        {
+          "slug": "grenades-and-melee",
+          "title": "Grenades and melee"
+        },
+        {
+          "slug": "guns",
+          "title": "Guns and ammunition"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "pages": [
+        {
+          "slug": "compatibility",
+          "title": "Compatibility"
+        },
+        {
+          "slug": "scripting",
+          "title": "Scripting"
+        },
+        {
+          "slug": "known-gaps",
+          "title": "Known gaps"
+        }
+      ]
+    }
+  ]
+}

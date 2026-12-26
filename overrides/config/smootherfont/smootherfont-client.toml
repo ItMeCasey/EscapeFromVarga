@@ -1,0 +1,41 @@
+[font]
+	#Active font family ID (e.g. inter, minecraft_smooth, open_sans, nunito, noto_serif, eb_garamond, roboto_slab, jetbrains_mono, or custom_*).
+	activeFontId = "custom_sharetechmono_regular"
+	#Global font scale multiplier (0.75 - 1.50).
+	# Default: 1.0
+	# Range: 0.75 ~ 1.5
+	fontScale = 1.0
+	#Vertical baseline offset in GUI pixels (-2.0 - 2.0).
+	# Default: 0.0
+	# Range: -2.0 ~ 2.0
+	verticalOffset = 0.0
+	#Oversampling factor for rasterized glyph smoothness (2.0 - 8.0).
+	# Default: 4.0
+	# Range: 2.0 ~ 8.0
+	oversample = 4.0
+	#Glyph atlas texture size (1024, 2048, or 4096).
+	# Default: 2048
+	# Range: 1024 ~ 4096
+	atlasSize = 2048
+
+[rendering]
+	#Font rasterization mode.
+	#Allowed Values: SDF_SMOOTH, HIGH_DPI_ATLAS
+	renderMode = "SDF_SMOOTH"
+	#Text drop shadow style.
+	#Allowed Values: VANILLA, SOFT, NONE
+	shadowStyle = "VANILLA"
+	#Drop shadow opacity multiplier (0.0 - 1.0).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	shadowOpacity = 0.25
+	#Apply smooth font rendering to in-world text (signs, nametags, etc.).
+	smoothWorldText = true
+
+[targets]
+	#Replace Minecraft's default UI and chat font.
+	replaceDefault = true
+	#Replace Minecraft's uniform/unicode fallback font.
+	replaceUniform = true
+	#Replace Minecraft's enchanting table (alt) font.
+	replaceAlt = false
