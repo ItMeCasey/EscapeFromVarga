@@ -1,0 +1,244 @@
+#Guns, parts and ammunition can be made at the Gunsmith Workbench.
+crafting = true
+#Players have no inventory besides the hotbar and what they wear: all room comes from rigs, backpacks and secure containers. The inventory key opens Worn Gear, and chests and other containers open beside it. What is already in the 27 slots can be taken out. Players in creative mode are not affected.
+lockInventory = false
+#How much damage bullets and grenades do, as a factor.
+# Default: 1.0
+# Range: 0.0 ~ 100.0
+damage = 0.55
+#How many times more a hit to the head does.
+# Default: 2.0
+# Range: 1.0 ~ 100.0
+headshot = 2.0
+#Bullets fall as they fly.
+bulletDrop = true
+#Bullets lose speed and damage as they fly.
+bulletDrag = true
+#Bullets go through wood, leaves, wool, glass and thin metal when they are strong enough.
+bulletsGoThrough = true
+#Bullets break glass and other fragile blocks.
+bulletsBreakFragileBlocks = true
+#How far shots move the view, as a factor.
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+recoil = 1.0
+#Guns get hot. A hot gun is less accurate and can jam.
+heat = true
+#Guns wear out as they are fired, and armor as it is hit.
+wear = true
+#Worn and hot guns can jam.
+jams = true
+#Heavy guns slow whoever holds them.
+weight = true
+#Sprinting and jumping tire the legs, aiming and heavy hits the arms.
+stamina = true
+#Always show the rounds left. Off: only for a moment after a look at the magazine or a reload.
+alwaysShowRounds = false
+#How far monsters hear a shot or a grenade, as a factor. 0 turns it off.
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+noise = 1.0
+#Frag grenades break glass, plants and other fragile blocks.
+grenadesBreakFragileBlocks = true
+#Monsters cannot see through smoke.
+smokeHides = true
+#Guns, parts and ammunition are found in chests.
+chestLoot = true
+#Give every player the guide book once.
+bookOnFirstJoin = false
+#Leave out the players' own resource packs. The game's, the mods' and the server's own packs still load.
+blockPlayerResourcePacks = false
+#Sights can be set to a distance and magnified ones for wind.
+sightZeroing = true
+#Wind pushes bullets.
+wind = true
+#How strong the wind is, as a factor.
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+windStrength = 1.0
+
+[guns]
+	#How far shots stray, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	spread = 1.0
+	#How often worn and hot guns jam, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	jamChance = 1.0
+	#How fast guns get hot, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	heatBuildup = 1.0
+	#How fast guns wear out, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	weaponWear = 1.0
+	#How much what is carried slows its carrier, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	weightPenalty = 1.0
+
+[encumbrance]
+	#Multiplier applied to all item, gun, ammo, and gear weights.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	weightScale = 1.0
+	#Weight in kg where light encumbrance begins (mild slowdown and higher stamina drain).
+	# Default: 20.0
+	# Range: 1.0 ~ 500.0
+	carryLightKg = 20.0
+	#Weight in kg where heavy encumbrance begins (sprinting disabled, strong slowdown).
+	# Default: 35.0
+	# Range: 1.0 ~ 500.0
+	carryHeavyKg = 35.0
+	#Weight in kg where the maximum movement slowdown penalty is reached.
+	# Default: 55.0
+	# Range: 1.0 ~ 1000.0
+	carryMaxKg = 55.0
+
+[ballistics]
+	#How fast bullets leave the muzzle, as a factor.
+	# Default: 1.0
+	# Range: 0.1 ~ 5.0
+	bulletSpeed = 1.0
+	#How hard bullets fall, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	dropStrength = 1.0
+	#How fast the air slows bullets, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	dragStrength = 1.0
+	#How hard water slows bullets, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	waterDrag = 1.0
+	#How many blocks a bullet flies before it is gone.
+	# Default: 1500
+	# Range: 32 ~ 4000
+	bulletRange = 1500
+
+[armor]
+	#How fast armor wears out, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	armorWear = 1.0
+
+[grenades]
+	#Grenade damage, as a factor on top of damage.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	grenadeDamage = 1.0
+	#How long fuses burn, as a factor.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	fuseTime = 1.0
+	#How long smoke lasts, as a factor.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	smokeTime = 1.0
+	#How long flares burn, as a factor.
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	flareTime = 1.0
+	#How long a flashbang blinds and deafens, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	flashTime = 1.0
+
+[monsters]
+	#How long a monster looks for what it heard.
+	# Default: 10
+	# Range: 0 ~ 600
+	searchSeconds = 10
+	#How fast a monster goes to a noise, as a factor on its walk.
+	# Default: 1.1
+	# Range: 0.1 ~ 3.0
+	searchSpeed = 1.1
+	#How many monsters can be looking at once.
+	# Default: 64
+	# Range: 0 ~ 1000
+	mostSearching = 64
+	#How many blocks prying a door is heard.
+	# Default: 12.0
+	# Range: 0.0 ~ 128.0
+	pryNoise = 12.0
+	#How many blocks breaking a door is heard.
+	# Default: 32.0
+	# Range: 0.0 ~ 128.0
+	breakNoise = 32.0
+
+[tiring]
+	#How fast legs and arms tire, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	drain = 1.0
+	#How fast they rest, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	recovery = 1.0
+
+[nightGear]
+	#Thermal sights and goggles outline warm bodies, night vision infrared flares.
+	thermalOutlines = true
+	#The farthest the rangefinder reads, in blocks.
+	# Default: 800
+	# Range: 16 ~ 2000
+	rangefinderRange = 800
+
+[hearing]
+	#How long loud shots and blasts deafen, as a factor. 0 turns it off.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	hearingLoss = 1.0
+	#The share that gets through earplugs.
+	# Default: 0.35
+	# Range: 0.0 ~ 1.0
+	earplugs = 0.35
+	#The share that gets through a headset.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	headset = 0.15
+	#The share that gets through the good headset.
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	topHeadset = 0.05
+
+[movement]
+	#How many blocks a walking step is heard by monsters.
+	# Default: 6.0
+	# Range: 0.0 ~ 64.0
+	footstepNoise = 6.0
+	#Heavy gear rattles.
+	gearRattle = true
+	#Leaves, grass, twigs, water and glass are heard underfoot.
+	brushSounds = true
+	#Bullets going close by crack and unsettle.
+	suppression = true
+
+[nightDevices]
+	#How long night devices take to come on, as a factor.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	startTime = 1.0
+	#How far thermal goggles pick out warmth, in blocks.
+	# Default: 72.0
+	# Range: 0.0 ~ 256.0
+	thermalReach = 72.0
+	#How far fused goggles pick out warmth.
+	# Default: 40.0
+	# Range: 0.0 ~ 256.0
+	fusedReach = 40.0
+	#How far enhanced goggles pick out warmth.
+	# Default: 56.0
+	# Range: 0.0 ~ 256.0
+	enhancedReach = 56.0
+	#How far a thermal clip-on picks out warmth.
+	# Default: 64.0
+	# Range: 0.0 ~ 256.0
+	thermalClipReach = 64.0
+	#How far a thermal scope picks out warmth.
+	# Default: 128.0
+	# Range: 0.0 ~ 256.0
+	thermalScopeReach = 128.0

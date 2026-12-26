@@ -1,0 +1,244 @@
+#Show the faction screen to a player of no faction who joins.
+askFactionOnJoin = true
+#What changing faction costs with Operator's Exchange, in scrip.
+# Default: 3000
+# Range: 0 ~ 1000000
+changeFactionScrip = 3000
+#What it costs without, in emeralds.
+# Default: 64
+# Range: 0 ~ 2304
+changeFactionEmeralds = 64
+#How often bosses, snipers and the Black Guard are there, as a factor on each map's own chance. 0 turns them off.
+# Default: 1.0
+# Range: 0.0 ~ 10.0
+bossChance = 1.0
+#Every player's own Safehouse. Off for servers that only want raids.
+safehouse = true
+#How many players can be in raids on this server at once. Squads beyond it wait.
+# Default: 20
+# Range: 1 ~ 1000
+maxPlayersInRaids = 20
+#Game minutes of raid time that pass in a real minute. 0 stops the clock.
+# Default: 7
+# Range: 0 ~ 720
+raidClockMinutesPerMinute = 7
+#What insuring one item costs with Operator's Exchange, in scrip.
+# Default: 200
+# Range: 0 ~ 1000000
+insureItemScrip = 200
+#What it costs without, in emeralds.
+# Default: 2
+# Range: 0 ~ 2304
+insureItemEmeralds = 2
+#Real minutes after a raid before insured gear can be claimed.
+# Default: 10
+# Range: 0 ~ 10080
+insuranceReturnMinutes = 10
+#Real minutes between a player's scav runs.
+# Default: 20
+# Range: 0 ~ 10080
+scavRunCooldownMinutes = 20
+#The most operators the computer plays in a raid, in places no player took. Not on maps without PvP. 0 turns them off.
+# Default: 6
+# Range: 0 ~ 40
+aiOperators = 6
+
+[raids]
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	raidLength = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	lobbyCountdown = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	lootAmount = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	lockedRoomKeys = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	extractTime = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	extractPrice = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	extractChance = 1.0
+
+[enemies]
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	enemyNumbers = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	enemiesNearPlayers = 1.0
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	enemyRespawnDelay = 1.0
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	enemyAccuracy = 0.65
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	enemyReactionTime = 1.5
+	# Default: 1.0
+	# Range: 0.1 ~ 4.0
+	enemySight = 1.0
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	enemyHealth = 1.25
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	bossHealth = 1.0
+
+[hearing]
+	hearing = true
+	distantSounds = true
+	# Default: 1500
+	# Range: 0 ~ 10000
+	rifleShotBlocks = 1500
+	# Default: 800
+	# Range: 0 ~ 10000
+	pistolShotBlocks = 800
+	# Default: 1200
+	# Range: 0 ~ 10000
+	shotgunShotBlocks = 1200
+	# Default: 2500
+	# Range: 0 ~ 10000
+	heavyShotBlocks = 2500
+	# Default: 300
+	# Range: 0 ~ 10000
+	suppressedShotBlocks = 300
+	# Default: 80
+	# Range: 0 ~ 10000
+	subsonicShotBlocks = 80
+	# Default: 2000
+	# Range: 0 ~ 10000
+	explosionNoiseBlocks = 2000
+	# Default: 20
+	# Range: 0 ~ 256
+	footstepNoiseBlocks = 20
+	# Default: 40
+	# Range: 0 ~ 1000
+	doorNoiseBlocks = 40
+	# Default: 70
+	# Range: 0 ~ 1000
+	glassNoiseBlocks = 70
+	# Default: 100
+	# Range: 0 ~ 256
+	flareNoticeBlocks = 100
+	# Default: 32
+	# Range: 0 ~ 256
+	alertOthersBlocks = 32
+	# Default: 12
+	# Range: 0 ~ 100
+	nearSearchers = 12
+	# Default: 3
+	# Range: 0 ~ 100
+	middleSearchers = 3
+	# Default: 60
+	# Range: 0 ~ 3600
+	alertSeconds = 60
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	sprintNoise = 2.0
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	nearBand = 0.25
+	# Default: 0.6
+	# Range: 0.0 ~ 1.0
+	middleBand = 0.6
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	wallMuffle = 0.5
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	indoorMuffle = 0.4
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	undergroundMuffle = 0.15
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	thunderCover = 0.25
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	distantVolume = 1.0
+
+[night]
+	# Default: 1.0
+	# Range: 0.1 ~ 4.0
+	nightSight = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nightGoggles = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nightFlashlights = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nightLasers = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nightBosses = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nightLoot = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	nightExperience = 1.0
+
+[weather]
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	fogDistance = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	weatherOnSight = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	weatherOnHearing = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	lightningStrikes = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	lightningFlash = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	windStrength = 1.0
+	screenDroplets = true
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	dropletStrength = 1.0
+	# Default: 4
+	# Range: 1 ~ 600
+	weatherChangeMinutesMin = 4
+	# Default: 9
+	# Range: 1 ~ 600
+	weatherChangeMinutesMax = 9
+
+[skills]
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	skillExperience = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	skillBonus = 1.0
+
+[safehouseTimes]
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	buildTime = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	craftTime = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	scoutTripTime = 1.0
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	fuelDuration = 1.0
+	# Default: 20
+	# Range: 0 ~ 168
+	trainingDayHours = 20
