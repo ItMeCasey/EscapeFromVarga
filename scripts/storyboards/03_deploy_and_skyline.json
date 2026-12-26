@@ -1,0 +1,44 @@
+{
+  "title": "Main Menu & Deploy Flow",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "gui_scale": 3,
+  "music": "ot:safehouse_2",
+  "shots": [
+    {
+      "id": "title_cards",
+      "map": "menu",
+      "time": "DAY",
+      "duration_sec": 4.0,
+      "hud": true,
+      "caption": "ESCAPE FROM VARGA",
+      "from": { "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "fov": 70 },
+      "to":   { "x": 0, "y": 0, "z": 0, "yaw": 0, "pitch": 0, "fov": 70 },
+      "actions": ["show_title_screen"]
+    },
+    {
+      "id": "terminal_region_map",
+      "map": "safehouse",
+      "time": "DAY",
+      "duration_sec": 5.5,
+      "hud": true,
+      "caption": "7 RAID ZONES · LIVE 12H DUAL CLOCKS",
+      "from": { "x": 0, "y": 65.6, "z": 0, "yaw": 0, "pitch": 0, "fov": 70 },
+      "to":   { "x": 0, "y": 65.6, "z": 0, "yaw": 0, "pitch": 0, "fov": 70 },
+      "actions": ["open_terminal", "select_map_downtown", "select_clock_slot_b", "click_deploy"]
+    },
+    {
+      "id": "frozen_sync_fade",
+      "map": "downtown",
+      "time": "SLOT_B",
+      "duration_sec": 4.0,
+      "hud": true,
+      "caption": "SYNCHRONIZED SQUAD DEPLOY",
+      "from": { "x": 240, "y": 65.6, "z": 240, "yaw": -135, "pitch": -6, "fov": 70 },
+      "to":   { "x": 240, "y": 65.6, "z": 240, "yaw": -120, "pitch": -8, "fov": 70 },
+      "ease": "smooth",
+      "actions": ["wait_for_squad_fade"]
+    }
+  ]
+}

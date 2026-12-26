@@ -1,0 +1,56 @@
+{
+  "title": "Safehouse Tour",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "gui_scale": 3,
+  "music": "ot:safehouse_1",
+  "shots": [
+    {
+      "id": "safehouse_establish",
+      "map": "safehouse",
+      "time": "DAY",
+      "duration_sec": 5.0,
+      "hud": false,
+      "caption": "YOUR SAFEHOUSE — GEAR UP BETWEEN RAIDS",
+      "from": { "x": -10, "y": 66.8, "z": -8, "yaw": -42, "pitch": 8, "fov": 68 },
+      "to":   { "x": -4,  "y": 66.2, "z": -2, "yaw": -35, "pitch": 6, "fov": 65 },
+      "ease": "smooth",
+      "actions": []
+    },
+    {
+      "id": "stash_monolithic",
+      "map": "safehouse",
+      "time": "DAY",
+      "duration_sec": 4.5,
+      "hud": true,
+      "caption": "MONOLITHIC UPGRADABLE STASH",
+      "from": { "x": 2, "y": 65.6, "z": -4, "yaw": 12, "pitch": 10, "fov": 70 },
+      "to":   { "x": 2, "y": 65.6, "z": -4, "yaw": 12, "pitch": 10, "fov": 68 },
+      "actions": ["open_stash", "scroll_stash", "close_screen"]
+    },
+    {
+      "id": "workbench_and_stations",
+      "map": "safehouse",
+      "time": "DAY",
+      "duration_sec": 5.0,
+      "hud": false,
+      "caption": "UPGRADE STATIONS · CRAFT · TRAIN",
+      "from": { "x": 8, "y": 66.4, "z": 2, "yaw": 110, "pitch": 12, "fov": 70 },
+      "to":   { "x": 2, "y": 66.2, "z": 8, "yaw": 145, "pitch": 8,  "fov": 66 },
+      "ease": "smooth",
+      "actions": []
+    },
+    {
+      "id": "wall_telephone_traders",
+      "map": "safehouse",
+      "time": "DUSK",
+      "duration_sec": 5.0,
+      "hud": true,
+      "caption": "7 TRADERS · TASKS · INSURANCE",
+      "from": { "x": -2, "y": 65.7, "z": 6, "yaw": -160, "pitch": 4, "fov": 70 },
+      "to":   { "x": -2, "y": 65.7, "z": 6, "yaw": -160, "pitch": 4, "fov": 68 },
+      "actions": ["open_telephone", "cycle_traders", "close_screen"]
+    }
+  ]
+}

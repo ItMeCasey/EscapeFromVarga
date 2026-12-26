@@ -8,6 +8,7 @@
     {"name": "Operator's Exchange", "file": "oe-neoforge-mc26.3-2026.12.1.jar", "local": "OperatorsExchange/neoforge-26.3/build/libs", "side": "both"},
     {"name": "Operator's Theater", "file": "ot-neoforge-mc26.3-2026.12.1.jar", "local": "OperatorsTheater/neoforge-26.3/build/libs", "side": "both"},
     {"name": "Operator's Infirmary", "file": "oi-neoforge-mc26.3-2026.12.1.jar", "local": "OperatorsInfirmary/neoforge-26.3/build/libs", "side": "both"},
+    {"name": "Escape from Varga Menu", "file": "varga-neoforge-mc26.3-2026.12.1.jar", "local": "EscapeFromVargaMenu/build/libs", "side": "both"},
     {"name": "Barely Core", "file": "barelycore-neoforge-mc26.3-2026.12.32.jar", "project": 1870508, "slug": "barely-core", "fileId": 10605355, "side": "both"},
     {"name": "Arc Effects", "file": "arceffects-neoforge-mc26.3-2026.12.6.jar", "project": 1878615, "slug": "arc-effects", "fileId": 10598486, "side": "both"},
     {"name": "BEI", "file": "bei-neoforge-mc26.3-2026.12.9.jar", "project": 1783910, "slug": "bei", "fileId": 10530478, "cache": "bei-26.3-neoforge-2026.12.9.jar", "side": "both"},
@@ -18,7 +19,6 @@
     {"name": "Sodium", "file": "sodium-neoforge-0.9.4-mc26.3.jar", "project": 394468, "slug": "sodium", "fileId": 10105304, "side": "client"},
     {"name": "Lithium", "file": "lithium-neoforge-0.26.6-mc26.3.jar", "project": 360438, "slug": "lithium", "fileId": 10135972, "side": "both"},
     {"name": "Iris (shaders off)", "file": "iris-neoforge-1.12.3-mc26.3.jar", "project": 455508, "slug": "irisshaders", "fileId": 10072781, "side": "client"},
-    {"name": "Simple Voice Chat (beta file)", "file": "voicechat-neoforge-2.6.28-26.3.jar", "project": 416089, "slug": "simple-voice-chat", "fileId": 10251724, "side": "both"},
-    {"name": "Not Enough Animations", "file": "notenoughanimations-neoforge-1.12.8-mc26.3.jar", "project": 433760, "slug": "not-enough-animations", "fileId": 10158146, "side": "client"}
+    {"name": "Simple Voice Chat (beta file)", "file": "voicechat-neoforge-2.6.28-26.3.jar", "project": 416089, "slug": "simple-voice-chat", "fileId": 10251724, "side": "both"}
   ]
 }

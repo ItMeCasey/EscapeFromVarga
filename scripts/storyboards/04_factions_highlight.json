@@ -1,0 +1,106 @@
+{
+  "title": "Factions Highlight Reel",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "gui_scale": 3,
+  "theme": "departures",
+  "music": "ot:safehouse_4",
+  "shots": [
+    {
+      "id": "stray_establish",
+      "map": "old_town",
+      "time": "DAY",
+      "duration_sec": 3.5,
+      "hud": false,
+      "caption": "STRAYS — SCAVENGERS IN CIVILIAN GEAR",
+      "from": { "x": 168, "y": 67.2, "z": 182, "yaw": -135, "pitch": 8, "fov": 68 },
+      "to":   { "x": 174, "y": 66.2, "z": 176, "yaw": -130, "pitch": 2, "fov": 60 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_stray", "idle_patrol"]
+    },
+    {
+      "id": "stray_closeup",
+      "map": "old_town",
+      "time": "DAY",
+      "duration_sec": 2.5,
+      "hud": false,
+      "from": { "x": 176, "y": 65.4, "z": 174, "yaw": 48, "pitch": -4, "fov": 48 },
+      "to":   { "x": 176, "y": 65.8, "z": 175, "yaw": 40, "pitch": -2, "fov": 45 },
+      "ease": "smooth",
+      "actions": ["aim_lowered_pose"]
+    },
+    {
+      "id": "warden_establish",
+      "map": "dam",
+      "time": "DUSK",
+      "duration_sec": 3.5,
+      "hud": false,
+      "caption": "WARDENS — PERIMETER ENFORCERS",
+      "from": { "x": 122, "y": 69, "z": 210, "yaw": -35, "pitch": 6, "fov": 68 },
+      "to":   { "x": 128, "y": 67.5, "z": 200, "yaw": -28, "pitch": 2, "fov": 58 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_warden", "patrol_checkpoint"]
+    },
+    {
+      "id": "crow_ambush",
+      "map": "factory",
+      "time": "DUSK",
+      "duration_sec": 3.5,
+      "hud": false,
+      "caption": "CROWS — RAIDERS & AMBUSHERS",
+      "from": { "x": 152, "y": 66.2, "z": 146, "yaw": 120, "pitch": 4, "fov": 70 },
+      "to":   { "x": 146, "y": 65.5, "z": 152, "yaw": 115, "pitch": 0, "fov": 58 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_crow", "ads_burst"]
+    },
+    {
+      "id": "black_guard_sweep",
+      "map": "harbor",
+      "time": "NIGHT",
+      "duration_sec": 3.5,
+      "hud": false,
+      "caption": "BLACK GUARD — HEAVY ESCORT",
+      "from": { "x": 280, "y": 66.5, "z": 128, "yaw": -85, "pitch": 5, "fov": 68 },
+      "to":   { "x": 288, "y": 65.8, "z": 126, "yaw": -80, "pitch": 1, "fov": 56 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_black_guard", "tactical_stack"]
+    },
+    {
+      "id": "foreman_guard_boss",
+      "map": "quarry",
+      "time": "DAY",
+      "duration_sec": 4.0,
+      "hud": false,
+      "caption": "FOREMAN GUARD — INDUSTRIAL BOSS DETAIL",
+      "from": { "x": 136, "y": 68, "z": 212, "yaw": 18, "pitch": 10, "fov": 68 },
+      "to":   { "x": 134, "y": 65.6, "z": 204, "yaw": 14, "pitch": -3, "fov": 54 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_foreman_guard", "boss_stance"]
+    },
+    {
+      "id": "varga_guard_elite",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 4.0,
+      "hud": false,
+      "caption": "VARGA GUARD — CORE SECURITY",
+      "from": { "x": 312, "y": 66.8, "z": 212, "yaw": -152, "pitch": 4, "fov": 68 },
+      "to":   { "x": 304, "y": 65.4, "z": 204, "yaw": -148, "pitch": -2, "fov": 52 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_varga_guard", "take_hit_flinch", "play_death_anim"]
+    },
+    {
+      "id": "ai_operators_skirmish",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 4.5,
+      "hud": false,
+      "caption": "HOSTILE OPERATORS — GEARED & COORDINATED",
+      "from": { "x": 222, "y": 68.5, "z": 274, "yaw": 142, "pitch": 14, "fov": 72 },
+      "to":   { "x": 236, "y": 66.0, "z": 262, "yaw": 134, "pitch": 2, "fov": 60 },
+      "ease": "smooth",
+      "actions": ["spawn_faction_operator", "firefight_exchange", "play_death_anim"]
+    }
+  ]
+}

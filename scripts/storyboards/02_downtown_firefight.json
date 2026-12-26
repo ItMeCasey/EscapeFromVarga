@@ -1,0 +1,92 @@
+{
+  "title": "Downtown Firefight (Multi-Angle Coverage)",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "gui_scale": 3,
+  "theme": "departures",
+  "music": null,
+  "shots": [
+    {
+      "id": "plaza_wide_crane",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 5.0,
+      "hud": false,
+      "caption": "DOWNTOWN — MEMORIAL PLAZA",
+      "from": { "x": 184, "y": 78, "z": 298, "yaw": -148, "pitch": -14, "fov": 74 },
+      "to":   { "x": 232, "y": 68, "z": 252, "yaw": -125, "pitch": -16, "fov": 66 },
+      "ease": "smooth",
+      "actions": []
+    },
+    {
+      "id": "street_low_tracking",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 4.0,
+      "hud": false,
+      "from": { "x": 208, "y": 64.9, "z": 304, "yaw": -8, "pitch": -2, "fov": 66 },
+      "to":   { "x": 216, "y": 65.1, "z": 286, "yaw": 4,  "pitch": -4, "fov": 62 },
+      "ease": "smooth",
+      "actions": ["spawn_patrol_ahead"]
+    },
+    {
+      "id": "fp_ads_contact",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 5.0,
+      "hud": true,
+      "caption": "AIM PUNCH · HIT FLINCH · 4 DEATH ANIMS",
+      "from": { "x": 212, "y": 65.6, "z": 298, "yaw": -10, "pitch": 2, "fov": 70 },
+      "to":   { "x": 216, "y": 65.2, "z": 284, "yaw": 4,   "pitch": 0, "fov": 56 },
+      "ease": "smooth",
+      "actions": ["stance_crouch", "ads", "fire_burst", "take_graze_hit", "kill_target"]
+    },
+    {
+      "id": "ots_flank_push",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 4.0,
+      "hud": false,
+      "from": { "x": 220, "y": 66.2, "z": 292, "yaw": 28, "pitch": 6, "fov": 64 },
+      "to":   { "x": 224, "y": 65.8, "z": 276, "yaw": 16, "pitch": 4, "fov": 60 },
+      "ease": "smooth",
+      "actions": ["third_person_ots", "walk_slow", "fire_burst"]
+    },
+    {
+      "id": "death_anim_closeup",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 3.0,
+      "hud": false,
+      "from": { "x": 228, "y": 65.6, "z": 268, "yaw": 130, "pitch": 10, "fov": 52 },
+      "to":   { "x": 226, "y": 65.2, "z": 270, "yaw": 140, "pitch": 14, "fov": 48 },
+      "ease": "smooth",
+      "actions": ["kill_target_closeup"]
+    },
+    {
+      "id": "skybridge_overhead",
+      "map": "downtown",
+      "time": "DUSK",
+      "duration_sec": 4.5,
+      "hud": false,
+      "caption": "SKYBRIDGES · GARAGE · CHECKPOINTS",
+      "from": { "x": 284, "y": 88, "z": 212, "yaw": 148, "pitch": 28, "fov": 72 },
+      "to":   { "x": 298, "y": 76, "z": 188, "yaw": 88,  "pitch": 16, "fov": 68 },
+      "ease": "smooth",
+      "actions": []
+    },
+    {
+      "id": "spire_horizon_pan",
+      "map": "downtown",
+      "time": "NIGHT",
+      "duration_sec": 6.0,
+      "hud": false,
+      "caption": "SEVEN CONNECTED ZONES — ONE HORIZON",
+      "from": { "x": 310, "y": 148, "z": 190, "yaw": -180, "pitch": 8, "fov": 75 },
+      "to":   { "x": 310, "y": 148, "z": 190, "yaw": 120,  "pitch": 6, "fov": 75 },
+      "ease": "smooth",
+      "actions": []
+    }
+  ]
+}
