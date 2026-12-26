@@ -21,4 +21,5 @@ key_iris.keybind.toggleShaders:key.keyboard.unknown
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.reload:key.keyboard.unknown
 key_key.barelyheard.open:key.keyboard.unknown
+directionalAudio:true
 soundCategory_music:0.5
