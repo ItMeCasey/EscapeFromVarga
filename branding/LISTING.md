@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Project ID | TBD (create in CurseForge) |
+| Project ID | 1910490 |
 | Name | Escape from Varga |
 | Slug | escape-from-varga |
 | Summary | A tactical extraction-shooter modpack built on the Operator's series. |
