@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="branding/banners/banner.png" alt="Escape from Varga" width="100%">
+</p>
+
 # Escape from Varga
 
 A NeoForge 26.3 extraction-shooter modpack built around the Operator's series (`OperatorsArmory`, `OperatorsExchange`, `OperatorsTheater`, and `OperatorsInfirmary`).
