@@ -1,12 +1,6 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ItMeCasey/EscapeFromVarga/main/branding/banners/banner.png" alt="Escape from Varga" width="100%">
-</p>
+![Escape from Varga](https://raw.githubusercontent.com/ItMeCasey/EscapeFromVarga/main/branding/banners/banner.png)
 
-<p align="center">
-  <a href="https://github.com/ItMeCasey/EscapeFromVarga"><img src="https://img.shields.io/badge/GitHub-Source-0b1c22?style=for-the-badge&logo=github&logoColor=f4ead7&labelColor=0b1c22&color=b4512a" alt="GitHub"></a>
-  <a href="https://github.com/ItMeCasey/EscapeFromVarga/issues"><img src="https://img.shields.io/badge/Issues-Bug%20Reports-0b1c22?style=for-the-badge&logo=github&logoColor=f4ead7&labelColor=0b1c22&color=b4512a" alt="Issues"></a>
-  <a href="https://itmecasey.com/wiki/oa/"><img src="https://img.shields.io/badge/Wiki-Operator's%20Series-0b1c22?style=for-the-badge&labelColor=0b1c22&color=ff9a3c" alt="Wiki"></a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Source-0b1c22?style=for-the-badge&logo=github&logoColor=f4ead7&labelColor=0b1c22&color=b4512a)](https://github.com/ItMeCasey/EscapeFromVarga) [![Issues](https://img.shields.io/badge/Issues-Bug%20Reports-0b1c22?style=for-the-badge&logo=github&logoColor=f4ead7&labelColor=0b1c22&color=b4512a)](https://github.com/ItMeCasey/EscapeFromVarga/issues) [![Wiki](https://img.shields.io/badge/Wiki-Operator's%20Series-0b1c22?style=for-the-badge&labelColor=0b1c22&color=ff9a3c)](https://itmecasey.com/wiki/oa/)
 
 **A tactical extraction-shooter modpack built on the Operator's series.**
 
@@ -58,9 +52,6 @@ Use the GitHub issue templates linked at the top of the page.
 
 ![The Operator's Series](https://raw.githubusercontent.com/ItMeCasey/EscapeFromVarga/main/branding/banners/h_more.png)
 
-<p align="center">
-  <a href="https://www.curseforge.com/minecraft/mc-mods/operators-armory"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsArmory/main/branding/thumbnail/thumbnail.png" width="24%" alt="Operator's Armory"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/operators-exchange"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsExchange/main/branding/thumbnail/thumbnail.png" width="24%" alt="Operator's Exchange"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/operators-theater"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsTheater/main/branding/thumbnail/thumbnail.png" width="24%" alt="Operator's Theater"></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/operators-infirmary"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsInfirmary/main/branding/thumbnail/thumbnail.png" width="24%" alt="Operator's Infirmary"></a>
-</p>
+<a href="https://www.curseforge.com/minecraft/mc-mods/operators-armory"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsArmory/main/branding/thumbnail/thumbnail.png" alt="Operator's Armory" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/operators-exchange"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsExchange/main/branding/thumbnail/thumbnail.png" alt="Operator's Exchange" width="230"></a>
+
+<a href="https://www.curseforge.com/minecraft/mc-mods/operators-theater"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsTheater/main/branding/thumbnail/thumbnail.png" alt="Operator's Theater" width="230"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/operators-infirmary"><img src="https://raw.githubusercontent.com/ItMeCasey/OperatorsInfirmary/main/branding/thumbnail/thumbnail.png" alt="Operator's Infirmary" width="230"></a>
